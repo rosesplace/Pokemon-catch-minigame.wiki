@@ -20,4 +20,6 @@ Tier 3: Master Ball
 
 ### Beta testers:
 
+[rosesplace](https://www.twitch.tv/rosesplace) (Creator)
 [FUNFamilyGaming](https://www.twitch.tv/funfamilygaming)
+[Savallusion](https://www.twitch.tv/savallusion)
