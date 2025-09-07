@@ -1,8 +1,8 @@
-🎮 Pokémon Catch Minigame
+##  Pokémon Catch Minigame
 
 Welcome to the Pokémon Catch Minigame — a Twitch chat integration game where wild Pokémon appear live on stream and viewers can catch them using chat commands!
 
-🚀 Features
+### 🚀 Features
 
 - Wild Pokémon appear in chat and on screen.
 - Viewers can try to catch them with Poké Balls.
