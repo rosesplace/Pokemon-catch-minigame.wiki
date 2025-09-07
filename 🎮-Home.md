@@ -16,3 +16,7 @@ Tier 3: Master Ball
 
 - Pokémon auto-flee after a random time (30–60 seconds).
 - Overlay animations, sounds, and Poké Ball effects included.
+
+
+Beta testers:
+FUNFamilyGaming
