@@ -1,27 +1,27 @@
 # 🎮 Commands Overview
 
 ## 🕹 Catching
-**!catch → Try to catch with a Poké Ball**
-**!catch greatball → Use a Great Ball (higher chance)**
-**!catch ultraball → Use an Ultra Ball (even higher chance)**
-**!catch masterball → Use a Master Ball (guaranteed)**
+- **!catch → Try to catch with a Poké Ball**
+- **!catch greatball → Use a Great Ball (higher chance)**
+- **!catch ultraball → Use an Ultra Ball (even higher chance)**
+- **!catch masterball → Use a Master Ball (guaranteed)**
 
 ---
 
 ## 📖 Pokédex
-**!pokedex → Shows the Pokémon you’ve caught**
+- **!pokedex → Shows the Pokémon you’ve caught**
 
 ---
 
 ## 🥚 Eggs
-**!egg → Claim your daily Mystery Egg**
-**!hatch → Check your egg timer / hatch when ready**
+- **!egg → Claim your daily Mystery Egg**
+- **!hatch → Check your egg timer / hatch when ready**
 
 ---
 
 ## 🗒 Quests
-**!quest → View your daily quest**
-**!quests → Alias for !quest**
+- **!quest → View your daily quest**
+- **!quests → Alias for !quest**
 
 ---
 
@@ -39,9 +39,9 @@
 ---
 
 ## 🛠 Moderator Only
-**!pokemon → Spawn a random Pokémon**
-**!pokemon <id> → Spawn by Pokémon ID**
-**!pokemon <name> → Spawn by Pokémon name**
-**!pokestop → Force the current Pokémon to flee**
+- **!pokemon → Spawn a random Pokémon**,
+- **!pokemon <id> → Spawn by Pokémon ID**,
+- **!pokemon <name> → Spawn by Pokémon name**,
+- **!pokestop → Force the current Pokémon to flee**
 
 ---
