@@ -19,4 +19,4 @@ Tier 3: Master Ball
 
 
 Beta testers:
-FUNFamilyGaming
+[FUNFamilyGaming](https://www.twitch.tv/funfamilygaming)
