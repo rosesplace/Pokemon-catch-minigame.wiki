@@ -20,7 +20,7 @@ This page explains how to set up and run the Pokémon Catch Minigame on your Twi
 - Copy the avvess token into "config.json" (replace the X's only: oauth:xxxxxxxxxxxx)
 
 ## 4. Run the bot:
-- Use the provided "start.exe"
+- Use the provided "PCM.exe"
 
 ## 5. Adding the Overlay to OBS
 - In OBS/Streamlabs, add a new Browser Source.
