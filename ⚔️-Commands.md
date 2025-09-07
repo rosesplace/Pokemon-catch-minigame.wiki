@@ -39,9 +39,9 @@
 ---
 
 ## 🛠 Moderator Only
-- **!pokemon → Spawn a random Pokémon**,
-- **!pokemon <id> → Spawn by Pokémon ID**,
-- **!pokemon <name> → Spawn by Pokémon name**,
+- **!pokemon → Spawn a random Pokémon**
+- **!pokemon <id> → Spawn by Pokémon ID**
+- **!pokemon <name> → Spawn by Pokémon name**
 - **!pokestop → Force the current Pokémon to flee**
 
 ---
