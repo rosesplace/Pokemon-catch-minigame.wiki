@@ -38,6 +38,7 @@ Open `config.json` in a text editor and adjust to your needs.
 
 ## ▶️ 3. Run the bot
 - Launch the bot with **`pokecharmbot.exe`**  
+- Give "pokecharm" moderator or VIP in your twitch chat.
 - If successful, you’ll see logs confirming connection:  
 
 ---
