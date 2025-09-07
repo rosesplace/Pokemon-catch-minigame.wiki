@@ -19,5 +19,6 @@ The bot always runs as pokecharm, you do not need your own OAuth key.
 - In OBS/Streamlabs, add a new Browser Source.
 - Set the URL to your local file: (file:///C:/path-to-your-folder/overlay.html)
 - Check "control audio with obs"
+- Make sure it is 1080x720
 - Adjust the size and position as needed.
 - Pokémon will now appear in your stream when spawned!
