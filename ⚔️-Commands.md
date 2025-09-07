@@ -43,3 +43,5 @@
 !pokemon <id> → Spawn by Pokémon ID
 !pokemon <name> → Spawn by Pokémon name
 !pokestop → Force the current Pokémon to flee
+
+---
