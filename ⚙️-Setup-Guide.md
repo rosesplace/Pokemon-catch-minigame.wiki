@@ -13,7 +13,7 @@ This page explains how to set up and run the Pokémon Catch Minigame on your Twi
 The bot always runs as pokecharm, you do not need your own OAuth key.
 
 ## 3. Run the bot:
-- Use the provided "PCM.exe"
+- Use the provided "pokecharmbot.exe"
 
 ## 4. Adding the Overlay to OBS
 - In OBS/Streamlabs, add a new Browser Source.
