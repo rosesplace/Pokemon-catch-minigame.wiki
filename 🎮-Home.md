@@ -18,5 +18,6 @@ Tier 3: Master Ball
 - Overlay animations, sounds, and Poké Ball effects included.
 
 
-Beta testers:
+### Beta testers:
+
 [FUNFamilyGaming](https://www.twitch.tv/funfamilygaming)
