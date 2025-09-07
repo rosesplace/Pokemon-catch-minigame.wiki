@@ -23,3 +23,4 @@ Tier 3: Master Ball
 - [Rosesplace](https://www.twitch.tv/rosesplace) (Creator)
 - [FUNFamilyGaming](https://www.twitch.tv/funfamilygaming)
 - [Savallusion](https://www.twitch.tv/savallusion)
+- [VtoonNyx](https://www.twitch.tv/vtoonnyx)
