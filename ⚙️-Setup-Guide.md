@@ -6,7 +6,6 @@ This page explains how to set up and run the **Pokémon Catch Minigame** on your
 
 ## 🖥 Requirements
 - **Node.js** (v18 or higher recommended)  
-- **A Twitch account** for your bot (default is `pokecharm`)  
 - **OBS, Streamlabs, or other streaming software**  
 
 ---
