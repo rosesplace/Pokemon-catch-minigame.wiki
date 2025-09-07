@@ -1,14 +1,45 @@
-# Catching
-!catch          → Everyone can use Poké Balls  
-!catch greatball → Tier 1 Subs +  
-!catch ultraball → Tier 2 Subs +  
-!catch masterball → Tier 3 Subs only  
+# 🎮 Commands Overview
 
-# Pokédex
-!pokedex → Shows the Pokémon you’ve caught  
+## 🕹 Catching
+!catch → Try to catch with a Poké Ball
+!catch greatball → Use a Great Ball (higher chance)
+!catch ultraball → Use an Ultra Ball (even higher chance)
+!catch masterball → Use a Master Ball (guaranteed)
 
-# Moderator Only
-!pokemon         → Spawn a random Pokémon  
-!pokemon <id>    → Spawn by Pokémon ID  
-!pokemon <name>  → Spawn by Pokémon name  
-!pokestop        → Force current Pokémon to flee  
+---
+
+## 📖 Pokédex
+!pokedex → Shows the Pokémon you’ve caught
+
+---
+
+## 🥚 Eggs
+!egg → Claim your daily Mystery Egg
+!hatch → Check your egg timer / hatch when ready
+
+---
+
+## 🗒 Quests
+!quest → View your daily quest
+!quests → Alias for !quest
+
+---
+
+## 🎉 Giveaways *(if enabled in config.json)*
+!pokeevent → Show which special seasonal event is active
+- `"halloween"` → Ghost-types  
+- `"winter"` → Ice-types  
+- `"valentine"` → Fairy-types  
+- `"summer"` → Water-types  
+- `"spring"` → Grass & Bug-types  
+- `"desert"` → Ground & Rock-types  
+- `"storm"` → Electric-types  
+- `"dragonfest"` → Dragon-types  
+
+---
+
+## 🛠 Moderator Only
+!pokemon → Spawn a random Pokémon
+!pokemon <id> → Spawn by Pokémon ID
+!pokemon <name> → Spawn by Pokémon name
+!pokestop → Force the current Pokémon to flee
