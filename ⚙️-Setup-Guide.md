@@ -15,9 +15,10 @@ This page explains how to set up and run the **Pokémon Catch Minigame** on your
 
 ---
 
-## ⚙️ 2. Configure `config.json`
+## ⚙️ 2. Configure `config.json5`
 
-Open `config.json` in a text editor and adjust to your needs.  
+Open `config.json5` in a text editor and adjust to your needs.  
+(JSON5 allows comments and trailing commas for easier editing.)
 
 ### Basic settings
 - `channel` → your Twitch channel name (lowercase)  
@@ -31,36 +32,51 @@ Open `config.json` in a text editor and adjust to your needs.
 - `giveawayDuration` → how long giveaways stay open (seconds)  
 
 ### Extra features
-- `giveawaysEnabled` → toggle giveaway system (`true` or `false`)  
+- `enableGiveaways` → toggle giveaway system (`true` or `false`)  
 - `specialEvent` → seasonal spawns (e.g. `"halloween"`, `"winter"`, `"valentine"`, `"summer"`, etc.)  
+- `difficulty` → catch rate difficulty (`easy`, `normal`, `hard`)  
+
+### AI_Licia integration (optional)
+Add these if you use AI_Licia as a Twitch AI co-host:  
+```json5
+"enableAILiciaIntegration": true,
+"aiLiciaApiKey": "YOUR_API_KEY",
+"aiLiciaImmediate": false, // true = Alicia reacts instantly
+"aiLiciaEvents": {
+  "spawn": true,
+  "catch": true,
+  "hatch": true,
+  "giveaway": true,
+  "seasonal": true
+}
+```
 
 ---
 
 ## ▶️ 3. Run the bot
 - Launch the bot with **`pokecharmbot.exe`**  
-- Give "pokecharm" moderator or VIP in your twitch chat.
+- Give "pokecharm" moderator or VIP in your Twitch chat.  
 - If successful, you’ll see logs confirming connection:  
 
----
-
+```
 ✅ Bot connected, starting auto spawns...
 ✅ WebSocket overlay server running on ws://localhost:8080
+```
 
 ---
 
 ## 🎨 4. Add Overlay to OBS
 1. In OBS/Streamlabs, add a new **Browser Source**  
-2. Set the URL to your local file, e.g.:  file:///C:/path-to-your-folder/overlay.html
+2. Set the URL to your local file, e.g.:  
 
----
+```
+file:///C:/path-to-your-folder/overlay.html
+```
 
 3. Check **"Control audio via OBS"**  
 4. Set resolution: **1080 x 720**  
 5. Resize/reposition as needed  
 
-Pokémon, Eggs, Evolutions, Seasonal Events, and Giveaways will now appear directly in your stream overlay!  
+Pokémon, Eggs, Evolutions, Seasonal Events, Giveaways, and AI_Licia reactions (if enabled) will now appear directly in your stream overlay!  
 
 ---
-
-
-
